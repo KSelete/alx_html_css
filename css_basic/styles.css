@@ -1,15 +1,33 @@
-header {
-    background-color: #333;
-    color: white;
-    padding: 10px;
-}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tweets</title>
+    <link href="base.css" rel="stylesheet" />
+    <link href="styles.css" rel="stylesheet" />
+</head>
+<body class="works_on_smartphone">
 
-footer {
-    background-color: #444;
-    color: white;
-    padding: 10px;
-}
+    <header>
+        <h1>My Tweets</h1>
+        <nav>
+            <ul>
+                <li class="logo">&#9733;</li> <!-- Unicode star as logo -->
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-.logo {
-    font-size: 2em;
-}
+    <main>
+        <article>
+            <p>This is where my tweets would go!</p>
+            <!-- You can add more tweet content here -->
+        </article>
+
+        <aside>
+            <p>Sidebar content here</p>
+        </aside>
+    <
